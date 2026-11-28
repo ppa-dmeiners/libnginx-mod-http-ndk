@@ -5,6 +5,7 @@ Maintainer: Debian Nginx Maintainers <pkg-nginx-maintainers@alioth-lists.debian.
 Uploaders: Jan Mojžíš <janmojzis@debian.org>,
 Build-Depends: debhelper-compat (= 13),
                dh-sequence-nginx,
+               nginx-dev (>= 1.30.8)
 Standards-Version: 4.7.2
 Homepage: https://github.com/simpl/ngx_devel_kit
 Vcs-Git: https://salsa.debian.org/nginx-team/libnginx-mod-http-ndk.git
