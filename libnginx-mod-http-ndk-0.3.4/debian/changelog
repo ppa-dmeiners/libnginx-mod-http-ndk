@@ -1,3 +1,9 @@
+libnginx-mod-http-ndk (1:0.3.4-4+ubuntu24.04.1+deb.meiners.net+5+1.30.8) noble; urgency=medium
+
+  * New upstream version 1.30.8
+
+ -- David Meiners <david@meiners.net>  Sat, 28 Nov 2026 07:39:22 +0000
+
 libnginx-mod-http-ndk (1:0.3.4-4+ubuntu24.04.1+deb.meiners.net+5+1.30.7) noble; urgency=medium
 
   * New upstream version 1.30.7
